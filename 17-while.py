@@ -27,3 +27,24 @@ while index < len(moviesList):
         continue
     print(moviesList[index])
     index += 1
+
+# 4 - Avaliação do filme com while
+print("4 - Avaliação do filme com while\n")
+
+movieName = input("Digite o nome do filme:\n")
+movieRating = int(input("Digite quantas avaliações deseja fazer\n"))
+
+total = 0
+count = 0
+
+while count < movieRating:
+    note = float(input("Digite a nota para o filme:\n"))
+    total += note
+    count += 1
+
+if movieRating > 0:
+    average = total / movieRating
+else:
+    average = 0
+
+print(f"Média de avaliação do filme {movieName} é {average:.2f}")
